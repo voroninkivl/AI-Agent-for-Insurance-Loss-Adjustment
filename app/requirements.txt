@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+pydantic
+pydantic-settings
+aiokafka
+boto3
+httpx
+python-multipart
+qdrant-client
+sentence-transformers
+openai
+pypdf
+python-docx

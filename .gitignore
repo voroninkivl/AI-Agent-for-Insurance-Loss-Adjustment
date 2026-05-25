@@ -1,0 +1,16 @@
+.venv
+.env
+.env.local
+app/.env.local
+.idea/
+__pycache__
+*.pyc
+*.log
+*.zip
+node_modules
+dist
+benchmark_runs/
+PROMPT
+postman
+benchmark
+insurance_norms_rag_corpus_ru
